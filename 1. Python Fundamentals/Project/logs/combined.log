@@ -1,0 +1,56 @@
+{"email":"risab@gmail.com","ip":"127.0.0.1","level":"info","message":"Registration request received","timestamp":"2026-05-05 22:21:58","userAgent":"PostmanRuntime/7.51.0","username":"risab"}
+{"email":"risab@gmail.com","level":"info","message":"Registration attempt","timestamp":"2026-05-05 22:21:58","username":"risab"}
+{"email":"risab@gmail.com","level":"info","message":"Password hashed successfully","timestamp":"2026-05-05 22:21:58","username":"risab"}
+{"email":"risab@gmail.com","error":"null value in column \"updated_by\" of relation \"user\" violates not-null constraint","level":"error","message":"Error creating user:","timestamp":"2026-05-05 22:21:58"}
+{"error":"null value in column \"updated_by\" of relation \"user\" violates not-null constraint","level":"error","message":"Registration error","timestamp":"2026-05-05 22:21:58"}
+{"email":"risab@gmail.com","ip":"127.0.0.1","level":"info","message":"Registration request received","timestamp":"2026-05-05 22:26:03","userAgent":"PostmanRuntime/7.51.0","username":"risab"}
+{"email":"risab@gmail.com","level":"info","message":"Registration attempt","timestamp":"2026-05-05 22:26:03","username":"risab"}
+{"email":"risab@gmail.com","level":"info","message":"Password hashed successfully","timestamp":"2026-05-05 22:26:03","username":"risab"}
+{"email":"risab@gmail.com","error":"null value in column \"updated_by\" of relation \"user\" violates not-null constraint","level":"error","message":"Error creating user:","timestamp":"2026-05-05 22:26:03"}
+{"error":"null value in column \"updated_by\" of relation \"user\" violates not-null constraint","level":"error","message":"Registration error","timestamp":"2026-05-05 22:26:03"}
+{"email":"risab@gmail.com","ip":"127.0.0.1","level":"info","message":"Registration request received","timestamp":"2026-05-05 22:27:55","userAgent":"PostmanRuntime/7.51.0","username":"risab"}
+{"email":"risab@gmail.com","level":"info","message":"Registration attempt","timestamp":"2026-05-05 22:27:55","username":"risab"}
+{"email":"risab@gmail.com","level":"info","message":"Password hashed successfully","timestamp":"2026-05-05 22:27:55","username":"risab"}
+{"email":"risab@gmail.com","error":"null value in column \"updated_by\" of relation \"user\" violates not-null constraint","level":"error","message":"Error creating user:","timestamp":"2026-05-05 22:27:55"}
+{"error":"null value in column \"updated_by\" of relation \"user\" violates not-null constraint","level":"error","message":"Registration error","timestamp":"2026-05-05 22:27:55"}
+{"email":"risab@gmail.com","ip":"127.0.0.1","level":"info","message":"Registration request received","timestamp":"2026-05-05 22:28:32","userAgent":"PostmanRuntime/7.51.0","username":"risab"}
+{"email":"risab@gmail.com","level":"info","message":"Registration attempt","timestamp":"2026-05-05 22:28:32","username":"risab"}
+{"email":"risab@gmail.com","level":"info","message":"Password hashed successfully","timestamp":"2026-05-05 22:28:32","username":"risab"}
+{"email":"risab@gmail.com","error":"null value in column \"updated_by\" of relation \"user\" violates not-null constraint","level":"error","message":"Error creating user:","timestamp":"2026-05-05 22:28:32"}
+{"error":"null value in column \"updated_by\" of relation \"user\" violates not-null constraint","level":"error","message":"Registration error","timestamp":"2026-05-05 22:28:32"}
+{"email":"risab@gmail.com","ip":"127.0.0.1","level":"info","message":"Registration request received","timestamp":"2026-05-05 22:28:50","userAgent":"PostmanRuntime/7.51.0","username":"risab"}
+{"email":"risab@gmail.com","level":"info","message":"Registration attempt","timestamp":"2026-05-05 22:28:50","username":"risab"}
+{"email":"risab@gmail.com","level":"info","message":"Password hashed successfully","timestamp":"2026-05-05 22:28:50","username":"risab"}
+{"email":"risab@gmail.com","error":"null value in column \"updated_by\" of relation \"user\" violates not-null constraint","level":"error","message":"Error creating user:","timestamp":"2026-05-05 22:28:50"}
+{"error":"null value in column \"updated_by\" of relation \"user\" violates not-null constraint","level":"error","message":"Registration error","timestamp":"2026-05-05 22:28:50"}
+{"email":"risab@gmail.com","ip":"127.0.0.1","level":"info","message":"Registration request received","timestamp":"2026-05-05 22:29:10","userAgent":"PostmanRuntime/7.51.0","username":"risab"}
+{"email":"risab@gmail.com","level":"info","message":"Registration attempt","timestamp":"2026-05-05 22:29:10","username":"risab"}
+{"email":"risab@gmail.com","level":"info","message":"Password hashed successfully","timestamp":"2026-05-05 22:29:11","username":"risab"}
+{"email":"risab@gmail.com","error":"null value in column \"updated_by\" of relation \"user\" violates not-null constraint","level":"error","message":"Error creating user:","timestamp":"2026-05-05 22:29:11"}
+{"error":"null value in column \"updated_by\" of relation \"user\" violates not-null constraint","level":"error","message":"Registration error","timestamp":"2026-05-05 22:29:11"}
+{"email":"risab@gmail.com","ip":"127.0.0.1","level":"info","message":"Registration request received","timestamp":"2026-05-05 22:30:02","userAgent":"PostmanRuntime/7.51.0","username":"risab"}
+{"email":"risab@gmail.com","level":"info","message":"Registration attempt","timestamp":"2026-05-05 22:30:02","username":"risab"}
+{"email":"risab@gmail.com","level":"info","message":"Password hashed successfully","timestamp":"2026-05-05 22:30:02","username":"risab"}
+{"email":"risab@gmail.com","level":"info","message":"User created successfully","timestamp":"2026-05-05 22:30:02","username":"risab"}
+{"email":"risab@gmail.com","level":"info","message":"User registered successfully","timestamp":"2026-05-05 22:30:02","userId":1,"username":"risab"}
+{"email":"risab@gmail.com","ip":"127.0.0.1","level":"info","message":"Registration request received","timestamp":"2026-05-05 22:30:45","userAgent":"PostmanRuntime/7.51.0","username":"risab"}
+{"email":"risab@gmail.com","level":"info","message":"Registration attempt","timestamp":"2026-05-05 22:30:45","username":"risab"}
+{"email":"risab@gmail.com","level":"warn","message":"Registration failed - email already exists","timestamp":"2026-05-05 22:30:45","username":"risab"}
+{"ip":"127.0.0.1","level":"info","message":"Login request received","timestamp":"2026-05-05 22:32:12","userAgent":"PostmanRuntime/7.51.0"}
+{"level":"warn","message":"Login attempt with missing credentials","timestamp":"2026-05-05 22:32:12"}
+{"email":"risab@gmail.com","ip":"127.0.0.1","level":"info","message":"Login request received","timestamp":"2026-05-05 22:32:20","userAgent":"PostmanRuntime/7.51.0"}
+{"email":"risab@gmail.com","level":"info","message":"Login attempt","timestamp":"2026-05-05 22:32:20"}
+{"attemptCount":1,"email":"risab@gmail.com","level":"warn","message":"Failed login attempt recorded","timestamp":"2026-05-05 22:32:20"}
+{"email":"risab@gmail.com","level":"warn","message":"Login failed - invalid password","remainingAttempts":4,"timestamp":"2026-05-05 22:32:20","userId":1}
+{"email":"risab@gmail.com","ip":"127.0.0.1","level":"info","message":"Login request received","timestamp":"2026-05-05 22:32:39","userAgent":"PostmanRuntime/7.51.0"}
+{"email":"risab@gmail.com","level":"info","message":"Login attempt","timestamp":"2026-05-05 22:32:39"}
+{"level":"error","message":"JWT_SECRET is not defined in environment variables","timestamp":"2026-05-05 22:32:39"}
+{"email":"risab@gmail.com","ip":"127.0.0.1","level":"info","message":"Login request received","timestamp":"2026-05-05 22:33:05","userAgent":"PostmanRuntime/7.51.0"}
+{"email":"risab@gmail.com","level":"info","message":"Login attempt","timestamp":"2026-05-05 22:33:05"}
+{"level":"error","message":"JWT_SECRET is not defined in environment variables","timestamp":"2026-05-05 22:33:05"}
+{"email":"risab@gmail.com","ip":"127.0.0.1","level":"info","message":"Login request received","timestamp":"2026-05-05 22:33:19","userAgent":"PostmanRuntime/7.51.0"}
+{"email":"risab@gmail.com","level":"info","message":"Login attempt","timestamp":"2026-05-05 22:33:19"}
+{"level":"error","message":"JWT_SECRET is not defined in environment variables","timestamp":"2026-05-05 22:33:19"}
+{"email":"risab@gmail.com","ip":"127.0.0.1","level":"info","message":"Login request received","timestamp":"2026-05-05 22:42:27","userAgent":"PostmanRuntime/7.51.0"}
+{"email":"risab@gmail.com","level":"info","message":"Login attempt","timestamp":"2026-05-05 22:42:27"}
+{"email":"risab@gmail.com","level":"info","message":"Login successful","timestamp":"2026-05-05 22:42:28","userId":1,"username":"risab"}

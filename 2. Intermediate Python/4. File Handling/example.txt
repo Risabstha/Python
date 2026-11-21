@@ -1,0 +1,3 @@
+Hello, this is an example file.
+This file is created using Python.
+This line is appended to the file.

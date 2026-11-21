@@ -7,7 +7,7 @@ print("Float:", x)
 x = True                  
 print("Bool:", x)
 x = "Hello World"
-print("Str:", x)
+print("Str:", x)co
  
  
  
